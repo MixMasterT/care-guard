@@ -1,0 +1,87 @@
+{
+  "success": true,
+  "run_id": "Zachery872_Cole117",
+  "framework": "crewai",
+  "patient": {
+    "name": "Zachery Cole",
+    "id": "4403cbc3-78eb-fbe6-e5c5-bee837f31ea9",
+    "fhir_file": null,
+    "gender": null,
+    "birth_date": null
+  },
+  "started_at": "2026-11-29T10:22:18.289291",
+  "completed_at": "2026-11-29T10:23:00.408901",
+  "summary": "Patient presents with a progressive increase in pain levels and significant fatigue over the past week. Current vital signs indicate critical metrics that require attention.",
+  "triage_decision": {
+    "action": "Immediate evaluation by a physician",
+    "priority": "high",
+    "summary": "Patient shows critical findings that necessitate urgent medical examination.",
+    "rationale": "The combination of elevated temperature, hypoxemia, and ST elevation represents concerning signs that require swift intervention.",
+    "followups": [
+      "Schedule chest X-ray and EKG.",
+      "Assess respiratory function and consider oxygen therapy."
+    ],
+    "emergency_flags": [
+      "hypoxemia",
+      "elevated temperature",
+      "ST elevation"
+    ],
+    "requires_immediate_action": true
+  },
+  "findings": [
+    {
+      "title": "Elevated Temperature",
+      "summary": "Patient presents with fever, indication of potential infection or inflammatory process.",
+      "details": null,
+      "support_score": null,
+      "confidence_level": "high",
+      "confidence_level_evidence": null,
+      "risk_level": "high"
+    },
+    {
+      "title": "Hypoxemia",
+      "summary": "Patient exhibits signs of low blood oxygen levels which may indicate respiratory distress.",
+      "details": null,
+      "support_score": null,
+      "confidence_level": "high",
+      "confidence_level_evidence": null,
+      "risk_level": "high"
+    },
+    {
+      "title": "ST Elevation",
+      "summary": "ECG findings show ST elevation suggesting possible cardiac event.",
+      "details": null,
+      "support_score": null,
+      "confidence_level": "high",
+      "confidence_level_evidence": null,
+      "risk_level": "high"
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Immediate assessment by a physician for further management.",
+      "priority": "high",
+      "rationale": "Critical findings necessitate urgent medical evaluation to prevent deterioration.",
+      "support_score": null,
+      "confidence_level": "high",
+      "confidence_level_evidence": null
+    }
+  ],
+  "metrics": {
+    "duration_ms": 42120,
+    "tokens_used": null,
+    "tool_calls": 2,
+    "steps_completed": null,
+    "success": true,
+    "error_message": null
+  },
+  "artifacts": {
+    "log_file": null,
+    "live_output_path": null,
+    "output_lines": [],
+    "raw_output": null,
+    "context_snapshot_path": null,
+    "framework_specific": {}
+  },
+  "error": null
+}
