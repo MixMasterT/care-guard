@@ -20,3 +20,5 @@ output/
 # Crew Knowledge handling
 crew/**/*/db/
 
+# Mac OS
+.DS_Store
