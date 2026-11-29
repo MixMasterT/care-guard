@@ -151,12 +151,13 @@ The system is designed to support multiple agentic AI frameworks. See the **[Int
 ```
 Biometric Server (Terminal 1)
     ↓ streams biometric events
-Main Monitor (Terminal 2, port 8501)
+Main Monitor (Terminal 3, port 8501)
     ↓ displays real-time data
     ↓ user clicks "Run Analysis"
-Agentic Monitor (Terminal 3, port 8502)
+Agentic Monitor (Terminal 4, port 8502)
     ↓ prepares data for agentic framework
     ↓ runs analysis (CrewAI, LangGraph, etc.)
+    ↓ optionally queries OpenSearch RAG (Terminal 2, port 9200)
     ↓ writes results to logs
 ```
 
@@ -173,7 +174,7 @@ Agentic Monitor (Terminal 3, port 8502)
 ## 📁 File Structure
 
 ```
-care-guard-agentic-ai/
+care-guard/
 ├── patient/                        # Patient monitoring system
 │   ├── biometric_scenario_server.py    # IoT device simulator
 │   ├── monitor.py                      # Main monitoring dashboard
@@ -202,16 +203,6 @@ care-guard-agentic-ai/
 - **Biometric Data**: The main monitor requires the biometric server to be running first
 - **Analysis Launch**: Agentic analysis only works when both monitors are running
 - **OpenSearch**: If using RAG features, ensure OpenSearch is running via Docker Compose
-
-## 🔄 Getting Back Into Development
-
-When returning to this project:
-
-1. **Review the documentation** in each solution directory to understand current implementations
-2. **Check the integration layer** to see how frameworks are connected
-3. **Run the system** using the Quick Start guide above
-4. **Test both frameworks** (CrewAI and LangGraph) to ensure they're working
-5. **Review recent logs** in `patient/agentic_monitor_logs/` to see what's been tested
 
 ## 🤝 Contributing
 
